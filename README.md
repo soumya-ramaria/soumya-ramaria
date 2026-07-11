@@ -107,7 +107,7 @@ I aspire to build products that solve real-world problems, simplify people's liv
 
 ## 📫 Let's Connect
 
-- LinkedIn: [https://www.linkedin.com/in/<your-linkedin-username>/](https://www.linkedin.com/in/soumya-ramaria-b8466326b/)
+- LinkedIn: [https://www.linkedin.com/in/soumya-ramaria-b8466326b/]
 - Email: ramariasoumya4@gmail.com
 
 ---
